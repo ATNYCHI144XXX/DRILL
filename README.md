@@ -44,7 +44,7 @@ NOW, THEREFORE, in consideration of the mutual covenants herein, the parties agr
 
 **2.1 Immediate Liquid Payment**  
 - The Government shall immediately remit the sum of $500,000.00 (Five Hundred Thousand USD) to the Architect via Wire Transfer/WAWF.  
-- Routing Reference: FA8819-25-C-KSS1 / CLIN 0001.
+- Routing Reference: ***********
 
 **2.2 The Asset Delivery (The Vehicle)**  
 - The Government shall deliver ONE (1) VINTAGE PACKARD to the Architect’s designated residence.
